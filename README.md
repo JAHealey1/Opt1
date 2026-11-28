@@ -1,3 +1,7 @@
+# Due to the release of ClueTrainer as an official RS3 Plugin, this application is no longer required and as such is not being maintained
+
+
+
 # Opt1
 
 Opt1 is a free and open-source macOS helper for *RuneScape 3* clue scrolls. Open a clue scroll
